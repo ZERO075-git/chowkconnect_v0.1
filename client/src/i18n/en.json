@@ -1,0 +1,88 @@
+{
+  "brand": "ChowkConnect",
+  "tagline": "Trusted Nearby Daily-Wage Workers & Verified Jobs",
+  "hero": {
+    "badge": "Made for Bharat • Mobile-First Marketplace",
+    "title": "Hire Verified Local Workers. Find Daily Work Near You.",
+    "subtitle": "Connecting masons, painters, plumbers, electricians, and helpers with households and contractors within minutes — with OTP attendance and UPI wage protection.",
+    "ctaWorker": "I Need Work (Worker)",
+    "ctaHirer": "I Want to Hire (Hirer)",
+    "ctaDashboard": "Go to My Dashboard"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "howItWorks": "How It Works",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "settings": "Settings",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "verification": "ID Verification",
+    "logout": "Logout",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "auth": {
+    "loginTitle": "Sign In or Register with Mobile",
+    "loginSubtitle": "Enter your 10-digit Indian mobile number to receive a 6-digit OTP.",
+    "phoneLabel": "Mobile Number",
+    "phonePlaceholder": "9876543210",
+    "chooseRole": "Choose Your Role (New Users)",
+    "workerRole": "Worker (Kaamgar)",
+    "workerRoleDesc": "Mason, painter, plumber, electrician, helper",
+    "hirerRole": "Hirer (Niyokta)",
+    "hirerRoleDesc": "Household, contractor, local business",
+    "sendOtp": "Send OTP",
+    "sendingOtp": "Sending OTP...",
+    "otpTitle": "Verify 6-Digit OTP",
+    "otpSentTo": "OTP sent to",
+    "otpLabel": "Enter 6-Digit Code",
+    "nameOptional": "Your Full Name (Optional)",
+    "verifyAndContinue": "Verify & Continue",
+    "verifying": "Verifying...",
+    "resendOtp": "Resend OTP",
+    "resendIn": "Resend available in",
+    "changePhone": "Change Mobile Number"
+  },
+  "status": {
+    "systemTitle": "Platform Foundation Status",
+    "apiOnline": "Backend API Connected",
+    "apiOffline": "Backend API Unreachable",
+    "checking": "Checking server status..."
+  },
+  "worker": {
+    "dashboardTitle": "Worker Dashboard",
+    "availableNow": "Available for Work Today",
+    "unavailableNow": "Marked Unavailable",
+    "trustScore": "Trust Score",
+    "verification": "Identity Verification",
+    "editProfile": "Edit Work Profile",
+    "uploadId": "Upload ID Document"
+  },
+  "hirer": {
+    "dashboardTitle": "Hirer Dashboard",
+    "editProfile": "Edit Hirer Profile"
+  },
+  "admin": {
+    "dashboardTitle": "Admin Panel",
+    "workerVerification": "Worker Verification Queue"
+  },
+  "features": {
+    "verifiedTitle": "ID-Verified Workers",
+    "verifiedDesc": "Admin-verified Aadhaar / e-Shram identity profiles with transparent trust scores.",
+    "geoTitle": "5–20 km Geo-Matching",
+    "geoDesc": "Real-time local job discovery using MongoDB 2dsphere proximity search.",
+    "otpTitle": "Start & End OTP Proof",
+    "otpDesc": "Dual attendance OTPs verify exact shift start and completion at the job site.",
+    "upiTitle": "Instant UPI & Ledger",
+    "upiDesc": "Razorpay UPI payment links triggered on completion with immutable wage ledger."
+  },
+  "pwa": {
+    "installTitle": "Install ChowkConnect App",
+    "installDesc": "Works offline and loads fast even on slow mobile networks.",
+    "installBtn": "Install App"
+  }
+}

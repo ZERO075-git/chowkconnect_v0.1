@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes highlightExpand {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes backdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes badgePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(104, 159, 56, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(104, 159, 56, 0);
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-white font-sans text-neutral-900 dark:bg-[#0D0E12] dark:text-neutral-100;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#FFCA20] px-6 py-3.5 text-base font-bold text-[#141414] shadow-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#f4be0d] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-[#FFCA20] focus:ring-offset-2 active:translate-y-0 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 dark:focus:ring-offset-[#0D0E12];
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#18181B] px-6 py-3.5 text-base font-bold text-white shadow-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#272324] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-neutral-700 focus:ring-offset-2 active:translate-y-0 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 dark:bg-white dark:text-[#141414] dark:hover:bg-neutral-200;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white px-6 py-3.5 text-base font-bold text-neutral-900 shadow-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-neutral-900 hover:bg-neutral-50 hover:shadow focus:outline-none focus:ring-2 focus:ring-[#FFCA20] focus:ring-offset-2 active:translate-y-0 active:scale-[0.98] dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-100 dark:hover:border-neutral-500 dark:hover:bg-neutral-800;
+  }
+
+  .card {
+    @apply rounded-2xl border border-neutral-200/90 bg-white p-5 shadow-sm transition-all duration-300 ease-out dark:border-neutral-800 dark:bg-[#16181F];
+  }
+
+  .card-hover {
+    @apply card hover:-translate-y-1.5 hover:border-[#FFCA20] hover:shadow-xl dark:hover:border-[#FFCA20]/70;
+  }
+
+  .rapido-underline {
+    @apply relative inline-block;
+  }
+
+  .rapido-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 100%;
+    height: 8px;
+    background: #FFCA20;
+    opacity: 0.75;
+    z-index: -1;
+    border-radius: 4px;
+    transform-origin: left;
+    animation: highlightExpand 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-slide-left {
+    animation: slideLeft 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-float-gentle {
+    animation: floatGentle 5.5s ease-in-out infinite;
+  }
+
+  .animate-modal-in {
+    animation: modalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-backdrop-fade {
+    animation: backdropFade 0.2s ease-out both;
+  }
+
+  .animate-badge-pulse {
+    animation: badgePulse 2.4s ease-in-out infinite;
+  }
+
+  .cc-card {
+    @apply rounded-2xl border border-neutral-200/90 bg-white shadow-sm transition-all duration-300 ease-out dark:border-neutral-800 dark:bg-[#16181F];
+  }
+
+  .cc-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-[#FFCA20]/20 px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#854D0E] dark:bg-[#FFCA20]/15 dark:text-[#FFCA20];
+  }
+
+  .cc-input {
+    @apply w-full rounded-xl border border-neutral-300 bg-white px-3.5 py-2.5 text-neutral-900 placeholder-neutral-400 transition focus:border-[#689F38] focus:outline-none focus:ring-2 focus:ring-[#689F38]/20 dark:border-neutral-700 dark:bg-neutral-950 dark:text-white;
+  }
+
+  .cc-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#FFCA20] font-bold text-[#141414] shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#f4be0d] hover:shadow-md active:scale-[0.98];
+  }
+
+  .cc-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white font-bold text-neutral-900 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-neutral-900 hover:bg-neutral-50 active:scale-[0.98] dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-100;
+  }
+
+  .bb-product-card {
+    @apply relative flex flex-col overflow-hidden rounded-2xl border border-neutral-200/90 bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[#84C225] hover:shadow-xl dark:border-neutral-800 dark:bg-[#16181F] dark:hover:border-[#84C225];
+  }
+
+  .bb-shimmer-line {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bb-shimmer-line::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 45%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    animation: shimmerSweep 3.2s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-slide-left,
+  .animate-float-gentle,
+  .animate-modal-in,
+  .animate-backdrop-fade,
+  .animate-badge-pulse,
+  .bb-shimmer-line::after,
+  .rapido-underline::after {
+    animation: none !important;
+  }
+  .btn-primary,
+  .btn-dark,
+  .btn-secondary,
+  .card-hover,
+  .bb-product-card {
+    transition: none !important;
+  }
+}
